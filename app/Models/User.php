@@ -10,7 +10,7 @@ use Laravel\Fortify\TwoFactorAuthenticatable;
 
 class User extends Authenticatable
 {
-    /** @use HasFactory<\Database\Factories\UserFactory> */
+    protected $table = 'users';
     use HasFactory, Notifiable, TwoFactorAuthenticatable;
 
     /**
